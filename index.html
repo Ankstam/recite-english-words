@@ -925,9 +925,7 @@
       const cat = ensureCategory($("importCatSelect").value || "默认");
       if (!raw) return;
 
-      const lines = raw.split(/
-?
-/);
+      const lines = raw.split(/\r?\n/);
       let added = 0;
       for (const line of lines) {
         const trimmed = line.trim();
