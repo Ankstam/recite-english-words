@@ -517,8 +517,8 @@
       repo: "backup",     // 仓库名
       path: "vocab.json", // 保存词库的文件路径
       branch: "main",     // 分支名
-      tokenPart1: "",     // API Token 前半段（勿提交到公开仓库）
-      tokenPart2: ""      // API Token 后半段（勿提交到公开仓库）
+      tokenPart1: "ghp_UgQSUDR2annZ50qs34zY97",     // API Token 前半段（勿提交到公开仓库）
+      tokenPart2: "lP2oS6AI2e2vLn"      // API Token 后半段（勿提交到公开仓库）
     };
 
     const LS_DATA_KEY = "oled_vocab_data_v2";
@@ -925,7 +925,8 @@
       const cat = ensureCategory($("importCatSelect").value || "默认");
       if (!raw) return;
 
-      const lines = raw.split(/?
+      const lines = raw.split(/
+?
 /);
       let added = 0;
       for (const line of lines) {
